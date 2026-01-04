@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        Nav {
+            background-color: black;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        Nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        Nav ul li a {
+            text-decoration: none;
+            color: white;
+            display: block;
+            padding: 10px 15px;
+            font-size: 20px;
+        }
+
+        a {
+            position: relative;
+            text-decoration: none;
+            color: #F8F9FF;
+            padding-bottom: 5px;
+        }
+
+        a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background-color: #AC6CFF;
+            transition: width 0.4s ease;
+        }
+
+        a:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="chapter 12-13.html">chapter 12-13</a></li>
+            <li><a href="chapter 14 - 16.html">chapter 14 - 16</a></li>
+        </ul>
+    </nav>
+</body>
+</html>

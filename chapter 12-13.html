@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+    <script>
+
+        let char = prompt("Enter a character:");
+        let ascii = char
+
+        if (ascii >= 48 && ascii <= 57) {
+            alert(char + " is a number");
+        } else if (ascii >= 65 && ascii <= 90) {
+            alert(char + " is an uppercase letter");
+        } else if (ascii >= 97 && ascii <= 122) {
+            alert(char + " is a lowercase letter");
+        } else {
+            alert(char + " is not a number or letter");
+        }
+
+
+        let num1 = Number(prompt("Enter first integer:"));
+        let num2 = Number(prompt("Enter second integer:"));
+
+        if (num1 > num2) {
+            alert(num1 + " is larger");
+        } else if (num2 > num1) {
+            alert(num2 + " is larger");
+        } else {
+            alert("Both numbers are equal");
+        }
+
+        let number = Number(prompt("Enter a number:"));
+
+        if (number > 0) {
+            alert(number + " is positive");
+        } else if (number < 0) {
+            alert(number + " is negative");
+        } else {
+            alert("The number is zero");
+        }
+
+        let ch = prompt("Enter a single character:")
+
+        if (ch === "a" || ch === "e" || ch === "i" || ch === "o" || ch === "u") {
+            alert(true);
+        } else {
+            alert(false);
+        }
+
+        let correctPassword = "12345";
+        let userPassword = prompt("Enter your password:");
+
+        if (!userPassword) {
+            alert("Please enter your password");
+        } else if (userPassword === correctPassword) {
+            alert("Correct! The password you entered matches the original password");
+        } else {
+            alert("Incorrect password");
+        }
+
+        let greeting;
+        let hour = 13;
+        if (hour < 18) {
+            greeting = "Good day";
+        } else {
+            greeting = "Good evening";
+        }
+        alert(greeting);
+
+        let time = Number(prompt("Enter time in 24-hour format (e.g., 1 - 12):"));
+
+        if (time >= 6 && time < 7) {
+            alert("Good morning");
+        } else if (time >= 12 && time < 2) {
+            alert("Good afternoon");
+        } else if (time >= 2 && time < 7) {
+            alert("Good evening");
+        } else if (time >= 7 && time <= 3) {
+            alert("Good night");
+        } else {
+            alert("Invalid time");
+        }
+
+
+    </script>
+
+</body>
+
+</html>

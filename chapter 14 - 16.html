@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+
+        let studentNamesLiteral = [];
+        alert("Empty array (literal) created: " + studentNamesLiteral);
+
+
+        let studentNamesObject = [];
+        alert("Empty array (object) created: " + studentNamesObject);
+
+
+        let fruits = ["Apple", "Banana", "Mango", "Orange"];
+        alert("Strings array: " + fruits);
+
+
+        let numbers = [10, 20, 30, 40, 50];
+        alert("Numbers array: " + numbers);
+
+
+        let boolArray = [true, false, true, false];
+        alert("Boolean array: " + boolArray);
+
+
+        let mixedArray = ["Huzaifa", 25, true, "Student", 3.14];
+        alert("Mixed array: " + mixedArray);
+
+
+        let qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
+        let qualificationList = "Education Qualifications in Pakistan:\n";
+        for (let i = 0; i < qualifications.length; i++) {
+            qualificationList += (i + 1) + ". " + qualifications[i] + "\n";
+        }
+        alert(qualificationList);
+
+
+        let students = ["Ali", "Sara", "Ahmed"];
+        let scores = [420, 350, 480];
+        let totalMarks = 500;
+
+        for (let i = 0; i < students.length; i++) {
+            let percentage = (scores[i] / totalMarks) * 100;
+            alert("Student: " + students[i] + "\nScore: " + scores[i] + "\nPercentage: " + percentage + "%");
+        }
+
+
+        let colors = ["Red", "Green", "Blue", "Yellow"];
+        alert("Initial colors array: " + colors);
+
+
+        let colorToAddStart = prompt("Enter a color to add at the beginning:");
+        colors.unshift(colorToAddStart);
+        alert("Updated colors array: " + colors);
+
+
+        let colorToAddEnd = prompt("Enter a color to add at the end:");
+        colors.push(colorToAddEnd);
+        alert("Updated colors array: " + colors);
+
+
+        let color1 = prompt("Enter first color to add at the beginning:");
+        let color2 = prompt("Enter second color to add at the beginning:");
+        colors.unshift(color1, color2);
+        alert("Updated colors array: " + colors);
+
+
+        colors.shift();
+        alert("After deleting first color: " + colors);
+
+
+        colors.pop();
+        alert("After deleting last color: " + colors);
+
+
+        let addIndex = Number(prompt("At which index do you want to add a color?"));
+        let colorAtIndex = prompt("Enter the color to add:");
+        colors.splice(addIndex, 0, colorAtIndex);
+        alert("After adding color at index " + addIndex + ": " + colors);
+
+
+        let deleteIndex = Number(prompt("At which index do you want to delete color(s)?"));
+        let deleteCount = Number(prompt("How many color(s) do you want to delete?"));
+        colors.splice(deleteIndex, deleteCount);
+        alert("After deleting " + deleteCount + " color(s) from index " + deleteIndex + ": " + colors);
+
+
+
+        let studentScores = [320, 450, 210, 390, 280];
+        alert("Original scores: " + studentScores);
+
+        alert("Scores in ascending order: " + studentScores);
+
+
+        let cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+        alert("All cities: " + cities);
+        let selectedCities = cities.slice(1, 4);
+        alert("Selected cities: " + selectedCities);
+
+
+        let arr = ["This", "is", "a", "single", "string"];
+        let singleString = arr.join(" ");
+        alert("Single string: " + singleString);
+
+
+        let fifoArray = [];
+
+        fifoArray.push("First");
+        fifoArray.push("Second");
+        fifoArray.push("Third");
+        fifoArray.push("Fourth");
+
+        alert("Values stored in FIFO array: " + fifoArray);
+
+
+        let manufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+        let menu = "Phone Manufacturers:\n";
+        for (let i = 0; i < manufacturers.length; i++) {
+            menu += (i + 1) + ". " + manufacturers[i] + "\n";
+        }
+
+        alert(menu);
+
+
+        let choice = Number(prompt("Enter the number of your preferred manufacturer:"));
+        if (choice >= 1 && choice <= manufacturers.length) {
+            alert("You selected: " + manufacturers[choice - 1]);
+        } else {
+            alert("Invalid choice");
+        }
+
+
+    </script>
+
+</body>
+
+</html>
